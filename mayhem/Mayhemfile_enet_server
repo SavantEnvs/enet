@@ -1,0 +1,9 @@
+project: savantenvs/enet
+target: enet_server
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/enet_server/testsuite
+cmds:
+  - cmd: /mayhem/enet_server
+    libfuzzer: true
+    timeout: 5
